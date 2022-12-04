@@ -1,4 +1,6 @@
-## Installation
+# WIKI: nubank_sdk 
+
+## Get Started
 
 Add this line to your application's Gemfile:
 
@@ -14,7 +16,7 @@ Or install it yourself as:
 
     $ gem install nubank_sdk
 
-## Usage
+## How-to: get my account balance of nubank? (Como obter o saldo da conta do nubank?)
 
 ```ruby
 require 'nubank_sdk'
@@ -53,3 +55,15 @@ get the account balance
 ```ruby
 user.account.balance # => 77.0
 ```
+
+## Classes to explore
+
+### User
+### Account
+### Credit
+### Auth
+
+## Gem classes open to use
+
+### CLient
+### ApiRoutes
